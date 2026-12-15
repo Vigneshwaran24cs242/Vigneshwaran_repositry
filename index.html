@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="bento">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>K.K. Vigneshwaran | Full-Stack Developer & CSE Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-layer"></div>
+
+  <!-- Sticky Navigation & Theme Switcher -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>KKV<span class="accent">.dev</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="theme-switcher" role="group" aria-label="UI Style Switcher">
+        <button class="theme-btn active" data-theme-btn="bento" title="Modern Bento Grid UI">Bento</button>
+        <button class="theme-btn" data-theme-btn="editorial" title="Minimalist Editorial UI">Editorial</button>
+        <button class="theme-btn" data-theme-btn="terminal" title="Cyber Terminal UI">Terminal</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero Section -->
+    <section class="hero card" id="about">
+      <div class="terminal-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="terminal-title">vigneshwaran@kpriet:~/portfolio — bash</span>
+      </div>
+      <div class="hero-grid">
+        <div class="hero-main">
+          <div class="badge">
+            <span class="pulse"></span> Open to Software Engineering & Full-Stack Internships
+          </div>
+          <h1>K.K. Vigneshwaran</h1>
+          <p class="subtitle">B.E. Computer Science &amp; Engineering Student &bull; Full-Stack Developer &bull; AI &amp; Cloud Enthusiast</p>
+          <p class="summary">
+            Enthusiastic and results-driven B.E. Computer Science and Engineering student (2024–2028) at KPRIET with hands-on industry experience in Full-Stack Web Development, AI-driven compliance frameworks, and cloud computing. Published conference researcher, active hackathon participant, and experienced intercollegiate event coordinator.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <button type="button" class="btn btn-secondary" id="copyEmailBtn" data-email="chitravignesh2006@gmail.com">
+              Copy Email
+            </button>
+            <button type="button" class="btn btn-ghost" onclick="window.print()">Print / Save CV</button>
+          </div>
+        </div>
+
+        <aside class="hero-meta">
+          <div class="meta-item">
+            <span class="meta-label">Institution</span>
+            <span class="meta-value">KPRIET (2024–2028)</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Academic Standing</span>
+            <span class="meta-value">CGPA: 8.0 / 10 &bull; Cloud Honors &amp; Minors</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Direct Contact</span>
+            <span class="meta-value">+91 9543772772</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Email &amp; LinkedIn</span>
+            <span class="meta-value">chitravignesh2006@gmail.com<br/>LinkedIn: Vigneshwaran K.K</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Experience & Research Bento Row -->
+    <section class="two-col" id="experience">
+      <article class="card">
+        <div class="terminal-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="terminal-title">experience.log</span>
+        </div>
+        <div class="section-header">
+          <span class="kicker">01 / Industry Experience</span>
+          <h2>Internship</h2>
+        </div>
+        <div class="timeline-card">
+          <div class="timeline-head">
+            <div>
+              <h3>Full Stack Development Intern</h3>
+              <p class="org">Techvolt Software</p>
+            </div>
+            <span class="pill">1 Month</span>
+          </div>
+          <ul class="clean-list">
+            <li>Designed and built responsive front-end interfaces and modular back-end web components.</li>
+            <li>Worked on end-to-end web application workflows, relational database integration, and RESTful API development following modern software engineering practices.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="terminal-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="terminal-title">publications.bib</span>
+        </div>
+        <div class="section-header">
+          <span class="kicker">02 / Academic Research</span>
+          <h2>Conference Publication</h2>
+        </div>
+        <div class="timeline-card highlight-border">
+          <div class="timeline-head">
+            <div>
+              <h3>AI-Powered Aerospace Manufacturing Compliance Validation Framework</h3>
+              <p class="org">Published Conference Paper</p>
+            </div>
+            <span class="pill">Published</span>
+          </div>
+          <p class="body-text">
+            Authored and published research focusing on automated regulatory verification and intelligent quality assurance workflows in aerospace manufacturing environments.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Projects Section with Filtering & Architecture Modal -->
+    <section class="card" id="projects">
+      <div class="terminal-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="terminal-title">ls -la ./projects</span>
+      </div>
+      <div class="section-header flex-between">
+        <div>
+          <span class="kicker">03 / Engineering Builds</span>
+          <h2>Key Projects</h2>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+          <button class="filter-btn" data-filter="mobile">Mobile / Safety</button>
+          <button class="filter-btn" data-filter="ai">AI &amp; Compliance</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="fullstack">
+          <div class="project-top">
+            <span class="project-tag">Full-Stack Web App</span>
+            <span class="status-badge">Completed</span>
+          </div>
+          <h3>Student Progress &amp; Internship Tracker</h3>
+          <p>
+            Full-stack web application built with Flask enabling students to systematically track academic milestones, coursework progress, and internship applications.
+          </p>
+          <div class="tech-tags">
+            <span>Python</span><span>Flask</span><span>REST API</span><span>HTML/CSS/JS</span>
+          </div>
+          <button class="btn-link open-modal" data-project="tracker">View System Architecture &rarr;</button>
+        </article>
+
+        <article class="project-card" data-category="mobile">
+          <div class="project-top">
+            <span class="project-tag">Real-Time Mobile App</span>
+            <span class="status-badge ongoing">Ongoing</span>
+          </div>
+          <h3>Women Safety Commute App</h3>
+          <p>
+            Real-time mobile application engineered for women's commute safety featuring continuous live location tracking and instant emergency SOS alerts.
+          </p>
+          <div class="tech-tags">
+            <span>Real-Time GPS</span><span>Emergency Alerts</span><span>Cloud Backend</span>
+          </div>
+          <button class="btn-link open-modal" data-project="safety">View System Architecture &rarr;</button>
+        </article>
+
+        <article class="project-card" data-category="ai">
+          <div class="project-top">
+            <span class="project-tag">AI Compliance System</span>
+            <span class="status-badge">Published</span>
+          </div>
+          <h3>Aerospace Compliance Validation Framework</h3>
+          <p>
+            Automated regulatory verification and intelligent quality assurance architecture designed to validate aerospace manufacturing standards.
+          </p>
+          <div class="tech-tags">
+            <span>Python</span><span>AI Compliance</span><span>Automated QA</span>
+          </div>
+          <button class="btn-link open-modal" data-project="aerospace">View System Architecture &rarr;</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Technical Skills & Education -->
+    <section class="two-col" id="skills">
+      <article class="card">
+        <div class="terminal-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="terminal-title">skills --json</span>
+        </div>
+        <div class="section-header">
+          <span class="kicker">04 / Technical Stack</span>
+          <h2>Skills &amp; Competencies</h2>
+        </div>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h4>Programming Languages</h4>
+            <div class="chips">
+              <span class="chip">Python</span>
+              <span class="chip">C</span>
+              <span class="chip">Java (Basics)</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h4>Web &amp; Full-Stack Development</h4>
+            <div class="chips">
+              <span class="chip">Full-Stack Web Applications</span>
+              <span class="chip">Flask</span>
+              <span class="chip">RESTful APIs</span>
+              <span class="chip">HTML5 / CSS3 / JavaScript</span>
+              <span class="chip">Database Integration</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h4>Core &amp; Emerging Areas</h4>
+            <div class="chips">
+              <span class="chip">Cloud Computing (Honors &amp; Minors)</span>
+              <span class="chip">AI-Driven Compliance Systems</span>
+              <span class="chip">Problem-Solving</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="terminal-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="terminal-title">education.md</span>
+        </div>
+        <div class="section-header">
+          <span class="kicker">05 / Academic Background</span>
+          <h2>Education</h2>
+        </div>
+        <div class="timeline-card">
+          <div class="timeline-head">
+            <div>
+              <h3>B.E. — Computer Science and Engineering</h3>
+              <p class="org">KPR Institute of Engineering and Technology (KPRIET)</p>
+            </div>
+            <span class="pill">2024 – 2028</span>
+          </div>
+          <ul class="clean-list">
+            <li><strong>Current CGPA:</strong> 8.0 / 10.0</li>
+            <li><strong>Specialization:</strong> Honors &amp; Minors in Cloud Computing</li>
+            <li>Active researcher and technical event organizer on campus.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- Leadership, Hackathons & Interests -->
+    <section class="card" id="leadership">
+      <div class="terminal-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="terminal-title">achievements --all</span>
+      </div>
+      <div class="section-header">
+        <span class="kicker">06 / Beyond Code</span>
+        <h2>Leadership, Hackathons &amp; Achievements</h2>
+      </div>
+      <div class="three-col">
+        <div class="mini-card">
+          <h3>Intercollegiate Event Coordinator</h3>
+          <p>Hosted and conducted multiple intercollegiate events, managing cross-functional teams, event schedules, and participant engagement.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Hackathons &amp; Codeathons</h3>
+          <p>Actively participated in multiple 24-hour hackathons and competitive codeathons, rapidly prototyping full-stack solutions under tight deadlines.</p>
+        </div>
+        <div class="mini-card">
+          <h3>KPRIET Men's Volleyball Team</h3>
+          <p>Represented the KPRIET Men's Volleyball Team in intercollegiate tournaments, demonstrating discipline, resilience, and team leadership.</p>
+        </div>
+      </div>
+
+      <div class="hobbies-strip">
+        <span class="meta-label">Hobbies &amp; Interests:</span>
+        <span class="chip">Exploring New Technologies</span>
+        <span class="chip">Playing Outdoor Games</span>
+        <span class="chip">Spending Quality Time with Friends &amp; Family</span>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="card" id="contact">
+      <div class="terminal-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="terminal-title">./send_message.sh</span>
+      </div>
+      <div class="two-col contact-grid">
+        <div>
+          <span class="kicker">07 / Get In Touch</span>
+          <h2>Let's Build Together</h2>
+          <p class="body-text">
+            Looking for a dedicated Full-Stack or Software Engineering intern? Reach out directly via email, phone, or the quick message form.
+          </p>
+          <div class="contact-details">
+            <p><strong>Phone:</strong> <a href="tel:+919543772772">+91 9543772772</a></p>
+            <p><strong>Email:</strong> <a href="mailto:chitravignesh2006@gmail.com">chitravignesh2006@gmail.com</a></p>
+            <p><strong>LinkedIn:</strong> Vigneshwaran K.K</p>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <label for="senderName">Your Name / Company</label>
+            <input type="text" id="senderName" name="name" placeholder="e.g., Priya Sharma — Recruiter" required />
+          </div>
+          <div class="form-row">
+            <label for="senderEmail">Email Address</label>
+            <input type="email" id="senderEmail" name="email" placeholder="recruiter@company.com" required />
+          </div>
+          <div class="form-row">
+            <label for="senderMessage">Role / Message</label>
+            <textarea id="senderMessage" name="message" rows="3" placeholder="Hi Vigneshwaran, we'd love to discuss an internship opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 K.K. Vigneshwaran &bull; Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <!-- Project Architecture Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle">Project Details</h3>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
